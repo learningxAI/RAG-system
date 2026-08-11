@@ -1,0 +1,16 @@
+Acme Robotics Engineering Practices
+
+Code Review Standards
+All pull requests require at least one approval before merging to main. PRs touching safety-critical firmware (motor control, obstacle detection) require two approvals, one of which must be from the Firmware Safety team. Reviewers are expected to respond within one business day.
+
+Deployment Process
+Backend services deploy via a staged rollout: canary (5% of traffic) for 30 minutes, then 50% for 2 hours, then full rollout, with automatic rollback if error rates exceed 1%. Firmware updates to physical devices are opt-in for the first 7 days before becoming mandatory.
+
+On-call Rotation
+Engineers participate in on-call rotations of one week at a time, roughly once every 6-8 weeks depending on team size. On-call engineers carry a pager for production incidents and are expected to acknowledge alerts within 15 minutes during business hours and 30 minutes outside business hours.
+
+Testing Requirements
+All new features require unit test coverage above 80% for the changed files. Safety-critical firmware code requires hardware-in-the-loop testing on physical test rigs before merging, in addition to unit and integration tests.
+
+Incident Response
+Incidents are classified SEV1 through SEV4 based on customer impact. SEV1 incidents (safety issues or full outage) trigger an immediate all-hands page and require a postmortem published within 5 business days.

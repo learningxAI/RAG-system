@@ -1,0 +1,16 @@
+Acme Robotics — RoboMower X1 Frequently Asked Questions
+
+What is the battery life of the RoboMower X1?
+The RoboMower X1 runs for up to 90 minutes on a full charge, covering approximately 0.5 acres depending on grass density and terrain slope. A full recharge from the docking station takes 60 minutes.
+
+Is the RoboMower X1 waterproof?
+The RoboMower X1 has an IPX5 rating, meaning it can operate safely in light rain. It automatically returns to its docking station if heavy rain is detected by its onboard sensors.
+
+How does the RoboMower X1 avoid obstacles?
+The device uses a combination of ultrasonic sensors and a downward-facing camera to detect obstacles, drop-offs, and boundary wires. It will stop and reroute around obstacles taller than 3 centimeters.
+
+What is the warranty on the RoboMower X1?
+The RoboMower X1 ships with a 2-year limited warranty covering manufacturing defects. The warranty does not cover damage from improper storage, water damage beyond the IPX5 rating, or unauthorized repairs.
+
+Can I control the RoboMower X1 from my phone?
+Yes, the Acme Robotics app (iOS and Android) allows scheduling, live location tracking, and manual override control. The app requires a Wi-Fi connection during initial setup but the mower operates independently afterward using its own boundary system.
